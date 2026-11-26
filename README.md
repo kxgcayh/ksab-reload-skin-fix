@@ -53,7 +53,12 @@ See [BUILDING.md](BUILDING.md).
 
 - The bug was reproduced in game on 2026-11-27 (save at full health, damage the player so KSAB puts the under-body
   on, load that save): neck, chest and arms invisible; `QueueNiNodeUpdate` did not fix it, re-equipping did.
-- The plugin itself: see NOTES.md for the in-game test of this build.
+- The plugin (1.0.0), tested in game on Skyrim AE 1.7.104 on 2026-11-27:
+  - the player, after the load above: the hidden skin is shown on the first check;
+  - a female NPC (KSAB `bEnableFemaleNPC=1`) in the same case: her hidden skin is shown;
+  - a save made while the under-body is worn: KSAB restores it and the plugin leaves the actor alone;
+  - two loads in quick succession: the checks left from the first load do not run.
+- Not tested: Skyrim SE 1.5.97. Details: NOTES.md.
 
 ## Credits and permissions
 
