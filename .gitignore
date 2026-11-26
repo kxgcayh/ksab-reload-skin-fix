@@ -1,0 +1,9 @@
+build/
+dist/
+docs/
+.DS_Store
+*.user
+.cache/
+__pycache__/
+*.zip
+releases/

@@ -1,0 +1,16 @@
+name = "KSAB-Reload-Skin-Fix"
+display_name = "KSAB Reload Skin Fix"
+version = "1.0.0"
+description = "Kagura Style Armor Break: shows the outfit skin KSAB leaves hidden after a save load (invisible neck, chest and arms, floating hands). SKSE plugin, no ESP."
+
+# archive path = source path (relative to this folder)
+[files]
+"SKSE/Plugins/KSABReloadSkinFix.dll" = "build/KSABReloadSkinFix.dll"
+"SKSE/Plugins/KSABReloadSkinFix-LICENSE.txt" = "LICENSE"
+"SKSE/Plugins/KSABReloadSkinFix-THIRD-PARTY.txt" = "THIRD-PARTY.txt"
+
+[nexus]
+mod_category = 95  # Nexus mod category: Bug Fixes; written as category= in the github .meta
+
+[github]
+repo = "kxgcayh/ksab-reload-skin-fix"
